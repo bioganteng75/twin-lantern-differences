@@ -1,0 +1,52 @@
+/* Twin Lanterns — page shell. The game itself is one canvas, letterboxed
+   to the window while keeping its 16:9 stage intact. */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100%;
+  background: #141021;
+  overflow: hidden;
+  font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+}
+
+body {
+  background:
+    radial-gradient(1100px 620px at 50% -10%, #34245c 0%, rgba(52, 36, 92, 0) 62%),
+    radial-gradient(900px 540px at 88% 112%, #4a2340 0%, rgba(74, 35, 64, 0) 60%),
+    #141021;
+}
+
+#stage {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+}
+
+#game {
+  display: block;
+  border-radius: 14px;
+  box-shadow:
+    0 30px 80px rgba(0, 0, 0, 0.62),
+    0 0 0 1px rgba(255, 214, 150, 0.16),
+    0 0 90px rgba(255, 170, 80, 0.12);
+  touch-action: none;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+#fallback {
+  position: absolute;
+  color: #f3e5c8;
+  font-size: 15px;
+  letter-spacing: 0.04em;
+  pointer-events: none;
+  opacity: 0;
+}
